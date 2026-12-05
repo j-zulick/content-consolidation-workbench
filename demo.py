@@ -20,13 +20,19 @@ def evaluate(data):
             source_id = required["source_id"]
             source = sources.get(source_id)
             quote = required["quote"]
-            if not quote.strip() or source is None or source_id not in case["source_ids"]:
-                state = "unverified_source"
+            if not quote.strip():
+                state, why = "unverified_source", "The required quote is empty."
+            elif source is None:
+                state, why = "unverified_source", f"No source with ID '{source_id}' exists."
+            elif source_id not in case["source_ids"]:
+                state, why = "unverified_source", f"Source '{source_id}' is not one of this draft's selected sources."
             elif quote not in source["body"]:
-                state = "unverified_source"
+                state, why = "unverified_source", f"Source '{source_id}' does not contain this exact quote."
+            elif quote in case["text"]:
+                state, why = "retained", f"The draft keeps the exact quote from '{source_id}'."
             else:
-                state = "retained" if quote in case["text"] else "missing_in_draft"
-            facts.append({"source_id": source_id, "quote": quote, "state": state})
+                state, why = "missing_in_draft", f"The draft drops this quote from '{source_id}'."
+            facts.append({"source_id": source_id, "quote": quote, "state": state, "why": why})
         if not selected or None in selected or not facts or any(f["state"] == "unverified_source" for f in facts):
             decision = "hold_source_evidence"
         elif intents != {case["intent"]}:
