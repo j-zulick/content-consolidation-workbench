@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "id": "install",
+      "intent": "install",
+      "body": "Measure the wall. Leave 40 cm clear above the frame."
+    },
+    {
+      "id": "mount",
+      "intent": "install",
+      "body": "Use the hardware specified by the manufacturer."
+    },
+    {
+      "id": "shop",
+      "intent": "buy",
+      "body": "Check the listed bracket dimensions before ordering."
+    }
+  ],
+  "drafts": [
+    {
+      "id": "missing-caveat",
+      "intent": "install",
+      "source_ids": [
+        "install",
+        "mount"
+      ],
+      "text": "Measure the wall.",
+      "required": [
+        {
+          "source_id": "install",
+          "quote": "Leave 40 cm clear above the frame."
+        }
+      ]
+    },
+    {
+      "id": "corrected",
+      "intent": "install",
+      "source_ids": [
+        "install",
+        "mount"
+      ],
+      "text": "Measure the wall. Leave 40 cm clear above the frame.",
+      "required": [
+        {
+          "source_id": "install",
+          "quote": "Leave 40 cm clear above the frame."
+        }
+      ]
+    },
+    {
+      "id": "mixed-intent",
+      "intent": "install",
+      "source_ids": [
+        "install",
+        "shop"
+      ],
+      "text": "Leave 40 cm clear above the frame.",
+      "required": [
+        {
+          "source_id": "install",
+          "quote": "Leave 40 cm clear above the frame."
+        }
+      ]
+    },
+    {
+      "id": "missing-source",
+      "intent": "install",
+      "source_ids": [
+        "install",
+        "other"
+      ],
+      "text": "Leave 40 cm clear above the frame.",
+      "required": [
+        {
+          "source_id": "other",
+          "quote": "Leave 40 cm clear above the frame."
+        }
+      ]
+    }
+  ]
+}
