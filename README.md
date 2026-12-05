@@ -12,3 +12,7 @@ python3 -B -m unittest -v
 ```
 
 The example is synthetic. All fixture content and implementation are original. The output supports review of this example and carries no claim about a live market, crawl, or practitioner. The coverage notes and release decision belong to the private work order. [Design reference](https://github.com/tylergargula/merged-content-analysis)
+
+## License
+
+MIT. See [LICENSE](LICENSE).
