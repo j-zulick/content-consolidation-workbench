@@ -17,8 +17,8 @@ Each draft gets one decision. Each required fact shows its `source_id`, its exac
 
 | Decision | Meaning | In the example |
 | --- | --- | --- |
-| `revise_missing_fact` | A required quote is in its source but not in the draft. | `missing-caveat` drops the 40 cm clearance from `install`. |
-| `ready_for_review` | Every required quote appears in the draft and all selected sources share the draft's intent. | `corrected` restores the exact clearance sentence. |
+| `revise_missing_fact` | A required quote is in its source but not in the draft. | `missing-caveat` drops the same-axle brake pad caveat from `install`. |
+| `ready_for_review` | Every required quote appears in the draft and all selected sources share the draft's intent. | `corrected` restores the exact same-axle sentence. |
 | `keep_separate` | The selected sources have more than one intent, so the pages should not be merged. | `mixed-intent` combines an `install` page with a `buy` page. The output does not name the conflicting intent. Compare `intent` in `example.json`. |
 | `hold_source_evidence` | A selected or required source is missing, unselected, or does not contain the quote, or the quote is empty. | `missing-source` cites `other`, which does not exist. |
 

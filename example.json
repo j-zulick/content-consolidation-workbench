@@ -3,17 +3,17 @@
     {
       "id": "install",
       "intent": "install",
-      "body": "Measure the wall. Leave 40 cm clear above the frame."
+      "body": "Lift the vehicle at its marked points. Replace brake pads on both wheels of the same axle."
     },
     {
       "id": "mount",
       "intent": "install",
-      "body": "Use the hardware specified by the manufacturer."
+      "body": "Torque the caliper bolts to the manufacturer's specification."
     },
     {
       "id": "shop",
       "intent": "buy",
-      "body": "Check the listed bracket dimensions before ordering."
+      "body": "Check the listed pad fitment before ordering."
     }
   ],
   "drafts": [
@@ -24,11 +24,11 @@
         "install",
         "mount"
       ],
-      "text": "Measure the wall.",
+      "text": "Lift the vehicle at its marked points.",
       "required": [
         {
           "source_id": "install",
-          "quote": "Leave 40 cm clear above the frame."
+          "quote": "Replace brake pads on both wheels of the same axle."
         }
       ]
     },
@@ -39,11 +39,11 @@
         "install",
         "mount"
       ],
-      "text": "Measure the wall. Leave 40 cm clear above the frame.",
+      "text": "Lift the vehicle at its marked points. Replace brake pads on both wheels of the same axle.",
       "required": [
         {
           "source_id": "install",
-          "quote": "Leave 40 cm clear above the frame."
+          "quote": "Replace brake pads on both wheels of the same axle."
         }
       ]
     },
@@ -54,11 +54,11 @@
         "install",
         "shop"
       ],
-      "text": "Leave 40 cm clear above the frame.",
+      "text": "Replace brake pads on both wheels of the same axle.",
       "required": [
         {
           "source_id": "install",
-          "quote": "Leave 40 cm clear above the frame."
+          "quote": "Replace brake pads on both wheels of the same axle."
         }
       ]
     },
@@ -69,11 +69,11 @@
         "install",
         "other"
       ],
-      "text": "Leave 40 cm clear above the frame.",
+      "text": "Replace brake pads on both wheels of the same axle.",
       "required": [
         {
           "source_id": "other",
-          "quote": "Leave 40 cm clear above the frame."
+          "quote": "Replace brake pads on both wheels of the same axle."
         }
       ]
     }
